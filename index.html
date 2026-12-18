@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitFlow — Support & Legal</title>
+  <style>
+    :root { --bg:#0b1117; --card:#131b24; --border:#233040; --text:#e6edf3; --muted:#8b9bb0; --accent:#00e5ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; padding:32px 16px 60px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:740px; margin:0 auto; }
+    .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; flex-wrap:wrap; gap:12px; }
+    .brand { font-size:26px; font-weight:800; letter-spacing:-0.3px; }
+    .brand span { color:var(--accent); }
+    .lang-btn { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:6px 12px; cursor:pointer; font-size:13px; }
+    .lang-btn:hover { border-color:var(--accent); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; margin-bottom:16px; }
+    h1,h2 { margin-top:0; color:#fff; }
+    h2 { font-size:18px; margin-bottom:10px; }
+    p { color:#cbd5e1; margin:8px 0; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    a.btn { display:inline-block; background:var(--accent); color:#000; font-weight:700; text-decoration:none; padding:10px 16px; border-radius:10px; font-size:14px; }
+    a.btn.secondary { background:transparent; color:var(--text); border:1px solid var(--border); }
+    a.btn.secondary:hover { border-color:var(--accent); }
+    a.mail { color:var(--accent); text-decoration:none; font-weight:600; }
+    a.mail:hover { text-decoration:underline; }
+    footer { text-align:center; color:var(--muted); font-size:12.5px; margin-top:32px; }
+    .uk { display:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">Fit<span>Flow</span></div>
+      <button class="lang-btn" id="langToggle">Українська</button>
+    </div>
+
+    <div class="card">
+      <div class="en">
+        <h2>Support &amp; Help</h2>
+        <p><strong>FitFlow</strong> is an offline-first workout planner and horizontal media player for your own exercise photos, GIFs, and videos — with no accounts, no ads, and no cloud tracking.</p>
+        <p>Need help, found a bug, or have a feature suggestion? Contact us directly:</p>
+        <p>Email: <a class="mail" href="mailto:DadBodKettlebell@gmail.com">DadBodKettlebell@gmail.com</a></p>
+        <div class="links">
+          <a class="btn" href="privacy.html">Privacy Policy</a>
+          <a class="btn secondary" href="terms.html">Terms &amp; Medical Disclaimer</a>
+        </div>
+      </div>
+
+      <div class="uk">
+        <h2>Підтримка та допомога</h2>
+        <p><strong>FitFlow</strong> — це офлайн-планувальник тренувань і горизонтальний плеєр для ваших власних фото, GIF та відео вправ — без реєстрації, реклами та хмарного стеження.</p>
+        <p>Потрібна допомога, знайшли баг або маєте ідею? Напишіть нам:</p>
+        <p>Email: <a class="mail" href="mailto:DadBodKettlebell@gmail.com">DadBodKettlebell@gmail.com</a></p>
+        <div class="links">
+          <a class="btn" href="privacy.html">Політика конфіденційності</a>
+          <a class="btn secondary" href="terms.html">Умови використання та Дисклеймер</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="en">
+        <h2>Quick FAQ</h2>
+        <p><strong>Where are my videos and workouts stored?</strong><br>100% locally on your device. FitFlow does not use external servers or cloud sync.</p>
+        <p><strong>How do I move my data to a new phone?</strong><br>Open <em>Settings ➔ Export Full Backup (.fitflow)</em>, transfer the encrypted file to your new device, and restore it via <em>Import Full Backup</em>.</p>
+      </div>
+      <div class="uk">
+        <h2>Часті питання (FAQ)</h2>
+        <p><strong>Де зберігаються мої відео та тренування?</strong><br>На 100% локально на вашому пристрої. FitFlow не використовує зовнішні сервери чи хмарну синхронізацію.</p>
+        <p><strong>Як перенести дані на новий телефон?</strong><br>Відкрийте <em>Налаштування ➔ Експорт повного бекапу (.fitflow)</em>, перенесіть зашифрований файл на новий телефон і відновіть через <em>Імпорт повного бекапу</em>.</p>
+      </div>
+    </div>
+
+    <footer>&copy; 2026 FitFlow &bull; Contact: DadBodKettlebell@gmail.com</footer>
+  </div>
+
+  <script>
+    let lang = "en";
+    const btn = document.getElementById("langToggle");
+    btn.addEventListener("click", () => {
+      lang = lang === "en" ? "uk" : "en";
+      document.querySelectorAll(".en").forEach(el => el.style.display = lang === "en" ? "block" : "none");
+      document.querySelectorAll(".uk").forEach(el => el.style.display = lang === "uk" ? "block" : "none");
+      btn.textContent = lang === "en" ? "Українська" : "English";
+    });
+  </script>
+</body>
+</html>
